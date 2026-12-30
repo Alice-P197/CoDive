@@ -1,0 +1,18 @@
+{
+  "name": "realtime-companion",
+  "version": "1.0.0",
+  "description": "CoDive · 语音当班：常驻桌面语音浮窗（点球/响指/唤醒词接通）、声纹认人、看屏看摄像头、操作电脑、口播回复。引擎、模型、Electron 全部自带，自包含。",
+  "author": {
+    "name": "小黑喵工作室"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CoDive · 语音当班",
+    "shortDescription": "和助手打电话：语音浮窗、声纹认人、响指/唤醒词、看屏动手。",
+    "longDescription": "常驻桌面浮窗「CoDive」：玻璃龙瞳动效，一点或一个响指/唤醒词就接通。耳朵听您说话并用声纹分辨人，嘴用 edge-tts 回话，眼睛可截屏与开摄像头，手可操作鼠标键盘。语音引擎、模型、Electron 全在包内，装好即用。",
+    "developerName": "小黑喵工作室",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "用语音陪陪我：给我打个电话。"
+  }
+}

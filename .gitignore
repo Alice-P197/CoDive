@@ -1,0 +1,6 @@
+tools/voice-call/runtime/
+tools/voice-call/data/voiceprints.json
+__pycache__/
+*.pyc
+*.log
+vendor/
