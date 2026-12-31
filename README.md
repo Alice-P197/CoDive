@@ -9,6 +9,7 @@
 Codex 的语音插件：屏幕右下角一个圆形浮窗，点一下、打个响指或喊一声 CoDive 就能接通。接通后你直接说话，当前 Codex 对话实时接你的话——看屏幕、开摄像头、操作鼠标键盘，回答由浮窗念出来。
 
 语音引擎、模型、sherpa-onnx、Electron 都在本仓库内，不依赖外部目录。
+<img width="797" height="428" alt="image" src="https://github.com/user-attachments/assets/f96ca4b5-ada0-4a82-a029-b75d840539bd" />
 
 ## 功能
 - **浮窗**：龙瞳小眼睛 ⇄ 灵动岛，同一壳体弹簧变形；可拖动、可停靠右缘；设置面板内置。
